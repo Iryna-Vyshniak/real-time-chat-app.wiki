@@ -4,11 +4,12 @@ Welcome to the Real-Time Chat App Wiki! Here you will find detailed documentatio
 
 ## Table of Contents
 
-1. [Introduction](#introduction)
-2. [Features](#features)
-3. [Installation](#installation)
-4. [Usage](#usage)
-5. [Contributing](#contributing)
-6. [FAQ](#faq)
-7. [License](#license)
+1. [Introduction](https://github.com/Iryna-Vyshniak/real-time-chat-app/wiki/Introduction)
+2. [Features](https://github.com/Iryna-Vyshniak/real-time-chat-app/wiki/Features)
+3. [Installation](https://github.com/Iryna-Vyshniak/real-time-chat-app/wiki/Installation)
+4. [Usage](https://github.com/Iryna-Vyshniak/real-time-chat-app/wiki/Usage)
+5. [Contributing](https://github.com/Iryna-Vyshniak/real-time-chat-app/wiki/Contributing)
+6. [FAQ](https://github.com/Iryna-Vyshniak/real-time-chat-app/wiki/FAQ)
+7. [License](https://github.com/Iryna-Vyshniak/real-time-chat-app/wiki/License)
+
 
