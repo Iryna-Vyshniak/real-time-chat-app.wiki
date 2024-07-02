@@ -15,9 +15,8 @@
 
 2. Install dependencies
    ```bash
-   cd backend
    npm install
-   cd ../frontend
+   cd frontend
    npm install
 
 3. Create a .env file in the backend directory with the necessary environment variables.
@@ -29,10 +28,9 @@
 
 4. Start the development server:
    ```bash
-   cd backend
+   npm run server
+   cd frontend
    npm run dev
-   cd ../frontend
-   npm start
 
 5. Open your browser and navigate to http://localhost:3000
 
